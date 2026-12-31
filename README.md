@@ -13,9 +13,9 @@ A local-first enterprise software project that connects daily operational work, 
 </div>
 
 <p align="center">
-  <a href="https://abes-online-view-only.nline--iew--nly--review.workers.dev/"><img src="assets/demo-button.gif" width="285" alt="Launch the invitation-only online demo"></a>
-  <a href="https://itshudsoncareer.github.io/Autonomous_Bakery_Enterprise_System/portfolio/Autonomous_Bakery_Enterprise_System_Flipbook_Trilingual.html"><img src="assets/flipbook-button.png" width="285" alt="Open the interactive trilingual flipbook"></a>
-  <a href="https://github.com/itshudsoncareer/Autonomous_Bakery_Enterprise_System/releases/download/v2026.12.31-portfolio/Autonomous_Bakery_Enterprise_System_Portfolio.pdf"><img src="assets/portfolio-button.png" width="285" alt="Download the original 21-page portfolio booklet"></a>
+  <a href="https://abes-online-view-only.nline--iew--nly--review.workers.dev/"><img src="assets/demo-button.gif" width="260" alt="Launch the invitation-only online demo"></a>
+  <a href="https://itshudsoncareer.github.io/Autonomous_Bakery_Enterprise_System/portfolio/Autonomous_Bakery_Enterprise_System_Flipbook_Trilingual.html"><img src="assets/flipbook-button.png" width="260" alt="Open the interactive trilingual flipbook"></a>
+  <a href="https://github.com/itshudsoncareer/Autonomous_Bakery_Enterprise_System/releases/download/v2026.12.31-portfolio/Autonomous_Bakery_Enterprise_System_Portfolio.pdf"><img src="assets/portfolio-button.png" width="260" alt="Download the original 21-page portfolio booklet"></a>
 </p>
 
 <div align="center">
